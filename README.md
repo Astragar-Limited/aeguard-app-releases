@@ -4,7 +4,7 @@
 
 Aeguard learns your computer's known-good baseline and records what changes: files, processes, network connections, USB devices and AI-agent activity. Where possible, each event is tied to the process or agent responsible.
 
-### [⬇ Download the latest version of Aeguard for Mac (Apple Silicon)](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest/download/Aeguard.dmg)
+### [⬇ Download the latest version of Aeguard for Mac (Apple Silicon)](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest)
 
 Aeguard is free to download and use.
 
