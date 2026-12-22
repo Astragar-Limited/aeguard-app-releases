@@ -1,10 +1,10 @@
 # Aeguard
 
-**Local, tamper-evident activity monitoring for macOS and Windows, by [Astragar](https://astragar.com).**
+**Local, tamper-evident activity monitoring for macOS, by [Astragar](https://astragar.com).**
 
 Aeguard learns your computer's known-good baseline and records what changes: files, processes, network connections, USB devices and AI-agent activity. Where possible, each event is tied to the process or agent responsible.
 
-### [⬇ Download the latest version of Aeguard](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest)
+### [⬇ Download the latest version of Aeguard for Mac (Apple Silicon)](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest/download/Aeguard.dmg)
 
 Aeguard is free to download and use.
 
@@ -43,33 +43,28 @@ Findings surface in the local dashboard. If you connect Aeguard to Astragar VRM 
 
 ## Downloads
 
-These links always point to the current release.
+This link always points to the current release.
 
 | Platform | Installer | Download |
 | --- | --- | --- |
-| macOS (Apple Silicon and Intel) | Disk image (`.dmg`) | [Download for Mac](https://dl.aeguard.app/Aeguard-latest-mac.dmg) |
-| Windows (64-bit) | Setup program (`.exe`) | [Download for Windows](https://dl.aeguard.app/aeguardwin-setup.exe) |
-| Windows (64-bit, managed deployment) | MSI package (`.msi`) | [Download MSI](https://dl.aeguard.app/aeguardwin.msi) |
+| macOS (Apple Silicon) | Disk image (`.dmg`) | [Download for Mac](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest/download/Aeguard.dmg) |
 
-For earlier versions and release notes, see [all releases](https://github.com/Astragar-Limited/aeguard-app-releases/tags).
+> Intel Macs and Windows are not supported in this release line.
+
+For earlier versions and release notes, see [all releases](https://github.com/Astragar-Limited/aeguard-app-releases/releases).
 
 
 ## Installation
 
-### macOS (12 Monterey or later)
+### macOS (11 Big Sur or later, Apple Silicon)
 
-1. Open `Aeguard-latest-mac.dmg`.
+1. Download and open `Aeguard.dmg`.
 2. Drag **Aeguard** into **Applications**.
-3. Launch Aeguard. On first run, macOS asks you to approve the Endpoint Security system extension — click **Open System Settings** and enable it under **Privacy & Security → Extensions → Endpoint Security Extensions**.
-4. Return to Aeguard; the dashboard opens once the extension is active.
+3. Eject the DMG and launch Aeguard from **Applications**.
+4. On first run, macOS asks you to approve the Endpoint Security system extension. Open **System Settings → General → Login Items & Extensions**, scroll to **Endpoint Security Extensions**, click the **(i)** button, toggle **Aeguard** on, and authenticate.
+5. Return to Aeguard; the dashboard opens once the extension is active.
 
-### Windows (10 build 19041 or later; Windows 11)
-
-**Interactive install (EXE):**
-1. Run `aeguardwin-setup.exe`.
-2. Accept the User Account Control prompt.
-3. Follow the installer.
-
+> On older macOS (pre-Ventura), the same control lives under **System Preferences → Security & Privacy → General**.
 
 ---
 
