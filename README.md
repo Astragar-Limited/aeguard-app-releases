@@ -47,7 +47,7 @@ This link always points to the current release.
 
 | Platform | Installer | Download |
 | --- | --- | --- |
-| macOS (Apple Silicon) | Disk image (`.dmg`) | [Download for Mac](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest/download/Aeguard.dmg) |
+| macOS (Apple Silicon) | Disk image (`.dmg`) | [Download for Mac](https://github.com/Astragar-Limited/aeguard-app-releases/releases/latest) |
 
 > Intel Macs and Windows are not supported in this release line.
 
